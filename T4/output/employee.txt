@@ -1,0 +1,6 @@
+Employee data stored successfully!
+Enter employee ID to search:
+Employee Found!
+ID: 1100
+Name: Sakib
+Salary: 1500.00
